@@ -83,10 +83,6 @@ Spatial data are really widely-used and are often a particular reason why [R]{.r
 
 As the heading would suggest, I'm housing various term definitions here. As of now, it makes most sense to me to provide the definition for a concept and then give the term in [{{< fa brands python >}} Python]{.py} & [{{< fa brands r-project >}} R]{.r}. Note that I also give a more functional definition of major concepts in the code tutorial pages upon first mention.
 
-## Contributing Guidelines
-
-{{< include /collabs.qmd >}}
-
 ## Additional Resources
 
 If this is of interest, consider checking out these useful coding language-specific tutorials and other attempts at [{{< fa brands r-project >}} R]{.r}/[{{< fa brands python >}} Python]{.py} bilingualism. See below:
